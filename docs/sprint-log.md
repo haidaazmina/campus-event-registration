@@ -9,17 +9,18 @@ By the end of this lab my user stories have acceptance criteria and my README sh
 | Issue | Task | Status |
 |-------|------|--------|
 | #1 | Add acceptance criteria to each user story | Done |
-| #2 | Number the requirements and link each story to one | In Progress |
+| #2 | Number the requirements and link each story to one | Done |
 | #3 | Add structure and ROADMAP to the README | In Progress |
 
 ### Daily standup notes
-- Standup 1: [what I will do now / what could block me]
-- Standup 2: [what I did / what is next / any blocker]
+- Standup 1: I will start working on adding acceptance criteria to user stories, and ensure my git branch and commit workflow are correct.
+- Standup 2: I finished issues #1 and #2 using feature branches and pull requests, and I am now finalizing the README structure for issue #3.
 
 ### Sprint review
-1. I finish issue no#1 but with some difficulty, but I manage to solve it.
+1. I finished issue #1 successfully by adding acceptance criteria to each user story despite some initial git merging challenges.
+2. I finish issue #2 bby numbering requirements and linking each story correctly.
 
 ### Retrospective
-- What went well: issue 1
-- What was difficult: to merge file
-- What I will change next time: to check again my fault
+- What went well: Successfully completing issue 1 and understanding the pull request workflow.
+- What was difficult: Managing file merges and resolving branch updates.
+- What I will change next time: Double-check git status and pull from main regularly to avoid merging issues.
