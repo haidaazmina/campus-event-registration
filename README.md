@@ -30,7 +30,7 @@ Students and club organizers often face challenges when managing campus events b
 - [✓] Problem statement written
 - [✓] Requirements numbered and linked to user stories
 - [✓] User stories have acceptance criteria
-- [x] Specialized technology chosen and explained
+- [✓] Specialized technology chosen and explained
 - [x] First prototype (later in the semester)
 
 ## Status
